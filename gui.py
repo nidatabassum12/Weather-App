@@ -4,7 +4,7 @@ from PIL import Image, ImageTk
 from io import BytesIO
 from datetime import datetime
 
-API_KEY = "47db8366d859ef794200cebe48159112"
+API_KEY = "YOUR_API_KEY"
 
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
 FORECAST_URL = "https://api.openweathermap.org/data/2.5/forecast"
@@ -249,7 +249,7 @@ middle_frame.columnconfigure(0, weight=1)
 middle_frame.columnconfigure(1, weight=1)
 
 bottom_frame = tk.Frame(window, bg="white")
-bottom_frame.pack(pady=20)
+bottom_frame.pack(pady=10)
 forecast_container = tk.Frame(bottom_frame, bg="white")
 forecast_container.pack()
 
