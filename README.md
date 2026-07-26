@@ -29,6 +29,15 @@ A modern Weather Application built using **Python**, **Tkinter**, and the **Open
 - OpenWeatherMap API
 
 ---
+## 📚 Skills Demonstrated
+
+- Python Programming
+- Tkinter GUI Development
+- REST API Integration
+- JSON Data Parsing
+- Exception Handling
+- GUI Design
+- HTTP Requests
 
 ## 📂 Project Structure
 
@@ -74,16 +83,11 @@ python main.py
 
 ## 📷 Screenshots
 
-Add screenshots of your application here.
+### Home Screen
+![Home Screen](screenshots/home.png)
 
-Example:
-
-- Home Screen
-- Current Weather
-- Hourly Forecast
-- 5-Day Forecast
-
----
+### Weather Forecast
+![Forecast](screenshots/forecast.png)
 
 ## 📋 Requirements
 
